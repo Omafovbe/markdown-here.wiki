@@ -1,4 +1,7 @@
-# Markdown Here Cheatsheet
+
+**_Adapted from Adam Pritchard Markdown-here wiki_**
+---
+
 
 This is intended as a quick reference and showcase. For more complete info, see John Gruber's original spec and the Github-flavored Markdown info page.
 
